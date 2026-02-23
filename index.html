@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korra vs Other Brands</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 24px;
+            color: #1a1a1a;
+            font-size: 1.8rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        thead th {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 14px 20px;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        thead th:first-child {
+            text-align: left;
+        }
+
+        tbody td {
+            padding: 14px 20px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 0.95rem;
+        }
+
+        tbody td:first-child {
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .yes {
+            color: #27ae60;
+            font-weight: 700;
+        }
+
+        .no {
+            color: #e74c3c;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Korra vs Other Brands</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Korra</th>
+                    <th>Other Brands</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Plastic</td>
+                    <td class="no">&#10007; No</td>
+                    <td class="yes">&#10003; Yes</td>
+                </tr>
+                <tr>
+                    <td>Wood</td>
+                    <td class="yes">&#10003; Yes</td>
+                    <td class="no">&#10007; No</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
